@@ -1,0 +1,115 @@
+.financesRoot {
+    padding: 2.5rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    background: var(--background);
+    color: var(--foreground);
+}
+
+.header {
+    margin-bottom: 3rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header h1 {
+    font-size: 2rem;
+    font-weight: 800;
+}
+
+.exportBtn {
+    background: var(--primary);
+    color: #fff;
+    padding: 0.6rem 1.25rem;
+    border-radius: 8px;
+    font-weight: 700;
+}
+
+.statGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin-bottom: 3rem;
+}
+
+.statCard {
+    background: var(--secondary);
+    padding: 2rem;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.label {
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: var(--muted);
+}
+
+.value {
+    font-size: 2rem;
+    font-weight: 900;
+    color: var(--primary);
+}
+
+.section {
+    background: var(--secondary);
+    padding: 2rem;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+}
+
+.section h3 {
+    margin-bottom: 2rem;
+    font-size: 1.25rem;
+    font-weight: 800;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table th {
+    text-align: left;
+    padding: 1rem;
+    border-bottom: 1px solid var(--border);
+    font-size: 0.8rem;
+    color: var(--muted);
+    text-transform: uppercase;
+}
+
+.table td {
+    padding: 1.25rem 1rem;
+    border-bottom: 1px solid var(--border);
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: var(--foreground);
+}
+
+.badge {
+    font-size: 0.75rem;
+    font-weight: 800;
+    padding: 4px 10px;
+    border-radius: 4px;
+}
+
+.PAID {
+    background: rgba(43, 172, 118, 0.1);
+    color: #2BAC76;
+}
+
+.PENDING {
+    background: rgba(237, 90, 70, 0.1);
+    color: #ed5a46;
+}
+
+.manageBtn {
+    font-size: 0.85rem;
+    color: var(--primary);
+    font-weight: 700;
+}
